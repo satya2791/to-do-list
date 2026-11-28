@@ -1,0 +1,52 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, sans-serif;
+    background: #fff;
+    color: #000;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.title { 
+    font-size: clamp(1.8rem, 6vw, 3rem); 
+    margin-top: 20px; 
+}
+.newTask { display: flex; gap: 10px; margin-top: 30px; }
+
+.newTask input {
+    flex: 1;
+    min-width: 0;          /* lets the input shrink on small screens */
+    padding: 10px;
+    font-size: 1rem;
+}
+
+.add { padding: 10px 16px; font-size: 1rem; cursor: pointer; }
+
+.tasks { list-style: none; margin-top: 30px; }
+
+.task {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.task label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.2rem;
+    word-break: break-word;
+}
+
+.task.completed label { text-decoration: line-through; color: #888; }
+
+.delete { padding: 6px 12px; cursor: pointer; }
